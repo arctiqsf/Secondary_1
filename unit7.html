@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Unit 7: Computers | الوحدة السابعة: الكمبيوترات</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f4f7fd;--cd:#fff;--tx:#14213d;--mu:#5a6780;--pr:#2457d6;--ac:#e8590c;--ok:#12805c;--bad:#c92a2a;--bd:#d9e1ee;--so:#e6edff;--wn:#fff3e0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1324;--cd:#172038;--tx:#e8edf8;--mu:#9fb0cf;--pr:#7aa2ff;--ac:#ffa45c;--ok:#4fd1a1;--bad:#ff8787;--bd:#2b3858;--so:#1e2d57;--wn:#33281a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1324;--cd:#172038;--tx:#e8edf8;--mu:#9fb0cf;--pr:#7aa2ff;--ac:#ffa45c;--ok:#4fd1a1;--bad:#ff8787;--bd:#2b3858;--so:#1e2d57;--wn:#33281a;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 56px);scroll-behavior:smooth}
+html[lang=en] ar,html[lang=en] .r,html[lang=ar] en,html[lang=ar] .e{display:none}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.75 "Segoe UI",Tahoma,Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--cd);z-index:10}
+header{background:linear-gradient(135deg,var(--pr),#7a3fd1);color:#fff;padding:30px 16px;text-align:center}
+h1{margin:0;font-size:1.7rem}header p{margin:4px 0 0;opacity:.92}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--cd);border-bottom:1px solid var(--bd);display:flex;gap:6px;overflow-x:auto;padding:8px 12px;align-items:center}
+nav a,nav button{white-space:nowrap;padding:6px 12px;border-radius:20px;background:var(--so);color:var(--pr);text-decoration:none;font:inherit;font-size:.9rem;border:0;cursor:pointer}
+nav button{background:var(--ac);color:#fff;font-weight:700;margin-inline-start:auto}
+main{max-width:920px;margin:auto;padding:14px}section{margin:28px 0}
+h2{font-size:1.45rem;border-inline-start:6px solid var(--ac);padding-inline-start:10px}h3{color:var(--pr);margin:20px 0 6px}
+.cd{background:var(--cd);border:1px solid var(--bd);border-radius:14px;padding:12px 15px;margin:10px 0}
+.df{border-inline-start:5px solid var(--pr)}.tp{background:var(--so)}.wn{background:var(--wn);border-color:var(--ac)}
+.gr{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--cd)}th,td{border:1px solid var(--bd);padding:6px 9px;text-align:center}th{background:var(--so)}td.l{text-align:start}
+tr.cur td{background:var(--ac);color:#fff;font-weight:700}
+svg.fg{width:100%;height:auto;background:var(--cd);border:1px solid var(--bd);border-radius:14px;margin:8px 0}
+svg text{fill:var(--tx);font:13px "Segoe UI",Tahoma,Arial,sans-serif}svg .s{stroke:var(--tx);fill:none;stroke-width:2}
+.bx{cursor:pointer}.bx rect{fill:var(--so);stroke:var(--pr);stroke-width:2;transition:.25s}.bx.hl rect{fill:var(--ac);stroke:var(--ac)}.bx.hl text{fill:#fff}
+.bx:hover rect{stroke-width:4}
+button.bt,select{font:inherit;padding:7px 14px;border-radius:10px;border:2px solid var(--pr);background:var(--cd);color:var(--tx);cursor:pointer;margin:3px}
+button.bt.on{background:var(--pr);color:#fff}.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center}
+.out{font-size:1.5rem;font-weight:700;color:var(--ok)}.lamp{font-size:2.4rem;filter:grayscale(1) opacity(.4);transition:.2s}.lamp.on{filter:none}
+.ok{background:var(--ok)!important;color:#fff!important;border-color:var(--ok)!important}.no{background:var(--bad)!important;color:#fff!important;border-color:var(--bad)!important}
+.tag{background:var(--pr);color:#fff;border-radius:6px;padding:0 8px;font-size:.8rem;margin-inline-end:5px}
+details{background:var(--cd);border:1px solid var(--bd);border-radius:10px;margin:7px 0;padding:7px 12px}summary{cursor:pointer;font-weight:600}details[open] summary{color:var(--ok)}
+footer{text-align:center;color:var(--mu);padding:22px}
+.k{border-inline-start:5px solid var(--ok)}.fc{min-height:150px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:1.2rem;cursor:pointer;border:3px solid var(--pr);border-radius:18px;background:var(--cd);padding:18px;margin:10px 0;transition:.2s}.fc.bk{background:var(--pr);color:#fff}.bar{height:10px;background:var(--so);border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ok);width:0;transition:.3s}
+nav a{cursor:pointer}nav a.on{background:var(--pr);color:#fff}.hm{text-align:center}.hm .bt{margin-top:8px}.pg-title{font-size:2rem}.hubb{position:fixed;z-index:20;inset-block-end:14px;inset-inline-start:14px;background:#14213d;color:#fff;text-decoration:none;padding:8px 14px;border-radius:24px;font-size:.85rem;box-shadow:0 4px 14px #0004}.xq summary{cursor:pointer;font-weight:600}</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker>
+<symbol id="g-and" viewBox="0 0 80 50"><path class="s" d="M0 15H20M0 35H20M62 25H80M20 5H42A20 20 0 0 1 42 45H20Z"/></symbol>
+<symbol id="g-or" viewBox="0 0 80 50"><path class="s" d="M0 15H24M0 35H24M62 25H80M16 5Q30 5 44 12Q58 20 62 25Q58 30 44 38Q30 45 16 45Q27 25 16 5Z"/></symbol>
+<symbol id="g-not" viewBox="0 0 80 50"><path class="s" d="M0 25H20M64 25H80M20 5L56 25L20 45Z"/><circle class="s" cx="60" cy="25" r="4"/></symbol>
+</defs></svg>
+<a class="hubb" href="index.html">⌂ ARCTIQ Hub</a><header><h1><en>Unit 7: Computers</en><ar>الوحدة السابعة: الكمبيوترات</ar></h1>
+<p><en>Grade 10 ICT · Lessons 1–3 · Study guide + revision + practice</en><ar>أولى ثانوي · الدروس 1–3 · شرح + مراجعة + تدريب</ar></p></header>
+<nav><a data-p="home" onclick="go('home')">🏠</a><a data-p="l1" onclick="go('l1')">1 · <en>Configuration</en><ar>البنية</ar></a><a data-p="l2" onclick="go('l2')">2 · <en>Software</en><ar>البرمجيات</ar></a><a data-p="l3" onclick="go('l3')">3 · <en>Logic</en><ar>المنطق</ar></a><a data-p="sum" onclick="go('sum')">⭐ <en>Summary</en><ar>الملخص</ar></a><a data-p="fl" onclick="go('fl')">🃏 <en>Flashcards</en><ar>بطاقات</ar></a><a data-p="pr" onclick="go('pr')">🎯 <en>Practice</en><ar>تدريب</ar></a><button id="lt">العربية</button></nav>
+<main>
+<section id="home"><h2>🏠 <en>Start here</en><ar>ابدأ من هنا</ar></h2><div class="gr hm">
+<div class="cd"><div class="pg-title">📘</div><b><en>Study guide</en><ar>الشرح</ar></b><p><en>3 lessons with diagrams, games and labs.</en><ar>3 دروس بمخططات وألعاب ومعامل.</ar></p><button class="bt" onclick="go('l1')">1 · <en>Configuration</en><ar>البنية</ar></button><button class="bt" onclick="go('l2')">2 · <en>Software</en><ar>البرمجيات</ar></button><button class="bt" onclick="go('l3')">3 · <en>Logic</en><ar>المنطق</ar></button></div>
+<div class="cd"><div class="pg-title">⭐</div><b><en>Quick revision</en><ar>مراجعة سريعة</ar></b><p><en>Key points and a smart cheat sheet.</en><ar>أهم النقاط وورقة غش ذكية.</ar></p><button class="bt" onclick="go('sum')"><en>Open summary</en><ar>افتح الملخص</ar></button></div>
+<div class="cd"><div class="pg-title">🃏</div><b><en>Flashcards</en><ar>بطاقات</ar></b><p><en>Flip, learn, track what you know.</en><ar>اقلب وتعلّم وتابع اللي حفظته.</ar></p><button class="bt" onclick="go('fl')"><en>Start</en><ar>ابدأ</ar></button></div>
+<div class="cd"><div class="pg-title">🎯</div><b><en>Practice</en><ar>تدريب</ar></b><p><en>Quiz + the most expected questions.</en><ar>اختبار + أكثر الأسئلة توقعًا.</ar></p><button class="bt" onclick="go('pr')"><en>Practice now</en><ar>تدرب الآن</ar></button></div></div>
+<div class="cd tp"><en>Tip: switch language any time with the button at the top right/left. Suggested path: lesson → flashcards → practice.</en><ar>نصيحة: بدّل اللغة في أي وقت بالزر في الأعلى. المسار المقترح: الدرس ← البطاقات ← التدريب.</ar></div></section><section id="l1"><h2><en>Lesson 1: Computer Configuration</en><ar>الدرس 1: بنية الكمبيوتر</ar></h2>
+<div class="gr">
+<div class="cd df"><b>Hardware</b><br><en>The physical parts: the main computer unit and peripheral devices (CPU, memory, storage).</en><ar>الأجزاء المادية: وحدة الكمبيوتر الرئيسية والأجهزة الطرفية (CPU، ذاكرة، تخزين).</ar></div>
+<div class="cd df"><b>Peripheral devices</b><br><en>Devices connected to a computer to use it: keyboard, mouse, display, printer.</en><ar>أجهزة نوصلها بالكمبيوتر لاستخدامه: لوحة المفاتيح، الفأرة، الشاشة، الطابعة.</ar></div></div>
+
+<h3><en>🖱️ Tap a part to explore · ▶ then watch data travel</en><ar>🖱️ اضغط على أي جزء لتكتشفه · ▶ ثم شاهد رحلة البيانات</ar></h3>
+<svg class="fg" viewBox="0 0 700 300" role="img" aria-label="Computer architecture" style="color:var(--tx)">
+<g class="s"><path d="M150 148H285M415 148H550M350 120V70M350 176V230" marker-end="url(#ar)"/><path d="M350 70V120M350 230V176" marker-end="url(#ar)" stroke="none"/></g>
+<g stroke="var(--ac)" fill="none" stroke-width="1.6" stroke-dasharray="5 4"><path d="M250 50L90 120M450 50L610 120"/></g>
+<g class="bx" data-i="cpu"><rect x="235" y="8" width="230" height="62" rx="10"/><text class="e" x="350" y="35" text-anchor="middle" font-weight="700">CPU</text><text class="e" x="350" y="55" text-anchor="middle">Control + Arithmetic</text><text class="r" x="350" y="35" text-anchor="middle" font-weight="700">CPU المعالج</text><text class="r" x="350" y="55" text-anchor="middle">التحكم + الحساب</text></g>
+<g class="bx" data-i="in"><rect x="20" y="120" width="130" height="56" rx="10"/><text class="e" x="85" y="153" text-anchor="middle">Input</text><text class="r" x="85" y="153" text-anchor="middle">الإدخال</text></g>
+<g class="bx" data-i="mem"><rect x="285" y="120" width="130" height="56" rx="10"/><text class="e" x="350" y="153" text-anchor="middle">Main memory</text><text class="r" x="350" y="153" text-anchor="middle">الذاكرة الرئيسية</text></g>
+<g class="bx" data-i="out"><rect x="550" y="120" width="130" height="56" rx="10"/><text class="e" x="615" y="153" text-anchor="middle">Output</text><text class="r" x="615" y="153" text-anchor="middle">الإخراج</text></g>
+<g class="bx" data-i="sec"><rect x="285" y="230" width="130" height="56" rx="10"/><text class="e" x="350" y="263" text-anchor="middle">Secondary memory</text><text class="r" x="350" y="263" text-anchor="middle">الذاكرة الثانوية</text></g>
+<text class="e" x="20" y="290" style="font-size:11px">solid = data flow · dashed = control flow</text><text class="r" x="20" y="290" style="font-size:11px">مصمت = تدفق البيانات · منقط = تدفق التحكم</text></svg>
+<div class="row"><button class="bt" id="run">▶ <en>Type the letter “A”</en><ar>اكتب الحرف “A”</ar></button></div>
+<div class="cd tp" id="ip"><en>Tap any box above.</en><ar>اضغط على أي مربع بالأعلى.</ar></div>
+
+<h3><en>The five components</en><ar>المكونات الخمسة</ar></h3>
+<div class="tw"><table><tr><th><en>Component</en><ar>المكوّن</ar></th><th><en>Role</en><ar>الدور</ar></th><th><en>Example</en><ar>مثال</ar></th></tr>
+<tr><td class="l"><b>Control unit</b><br><ar>وحدة التحكم</ar></td><td class="l"><en>Executes instructions, issues commands to every function</en><ar>تنفّذ التعليمات وتصدر أوامر لكل وظيفة</ar></td><td>CPU</td></tr>
+<tr><td class="l"><b>Arithmetic unit</b><br><ar>وحدة الحساب</ar></td><td class="l"><en>Performs calculations</en><ar>تؤدي العمليات الحسابية</ar></td><td>CPU</td></tr>
+<tr><td class="l"><b>Storage</b><br><ar>التخزين</ar></td><td class="l"><en>Main: temporary · Secondary: long-term</en><ar>رئيسية: مؤقت · ثانوية: طويل المدى</ar></td><td>RAM · HDD · SSD · USB</td></tr>
+<tr><td class="l"><b>Input</b><br><ar>الإدخال</ar></td><td class="l"><en>Inputs information from outside</en><ar>يُدخل المعلومات من الخارج</ar></td><td>Keyboard, Mouse, Scanner</td></tr>
+<tr><td class="l"><b>Output</b><br><ar>الإخراج</ar></td><td class="l"><en>Outputs information outside the computer</en><ar>يُخرج المعلومات خارج الكمبيوتر</ar></td><td>Display, Printer</td></tr></table></div>
+<div class="cd df"><b>CPU</b> = <en>Control unit + Arithmetic unit.</en><ar>وحدة التحكم + وحدة الحساب.</ar></div>
+<div class="cd tp"><en>🪑 Main memory is your <b>desk</b>: small, fast, only what you’re using now. 📚 Secondary memory is the <b>library</b>: huge and permanent.</en><ar>🪑 الذاكرة الرئيسية هي <b>سطح مكتبك</b>: صغير وسريع وفيه اللي بتشتغل عليه دلوقتي. 📚 الثانوية هي <b>المكتبة</b>: ضخمة ودائمة.</ar></div>
+
+<h3><en>🎮 Game: sort the device</en><ar>🎮 لعبة: صنّف الجهاز</ar></h3>
+<div class="cd"><div class="row" id="gi"></div><div class="row" id="gc"></div><div class="row" id="gm"></div></div>
+
+<h3>Interfaces</h3>
+<div class="gr"><div class="cd"><span class="tag">USB</span><en>Most common for peripherals: printers, keyboards, external drives.</en><ar>الأكثر شيوعًا للأجهزة الطرفية: طابعات، لوحات مفاتيح، هاردات خارجية.</ar></div>
+<div class="cd"><span class="tag">HDMI</span><en>One cable carries video, audio and data: TVs and audio equipment.</en><ar>كابل واحد لفيديو وصوت وبيانات: تلفزيونات ومعدات صوت.</ar></div>
+<div class="cd"><span class="tag">Ethernet</span><en>Wired LAN standard at home/office; hubs and routers.</en><ar>معيار الشبكة السلكية في البيت والمكتب؛ Hub وRouter.</ar></div></div>
+<div class="cd wn"><en>⚠️ Mistakes: confusing main (temporary) with secondary (permanent) memory · calling SSD/USB output devices (they are storage) · forgetting CPU = 2 units.</en><ar>⚠️ أخطاء: الخلط بين الرئيسية (مؤقتة) والثانوية (دائمة) · اعتبار SSD/USB إخراج (هما تخزين) · نسيان إن CPU = وحدتين.</ar></div>
+<h3><en>More book facts</en><ar>معلومات إضافية من الكتاب</ar></h3>
+<ul><li><en>Storage devices are divided into <b>main memory</b> (temporarily stores programs and data) and <b>secondary memory</b> (long-term storage).</en><ar>أجهزة التخزين تنقسم إلى <b>ذاكرة رئيسية</b> (تخزّن البرامج والبيانات مؤقتًا) و<b>ذاكرة ثانوية</b> (تخزين طويل المدى).</ar></li><li><en>Control flow reaches every device; data flows: input → main memory ↔ arithmetic unit; main memory ↔ secondary memory; main memory → output.</en><ar>تدفق التحكم يصل لكل الأجهزة؛ والبيانات: إدخال ← ذاكرة رئيسية ↔ وحدة الحساب؛ ذاكرة رئيسية ↔ ثانوية؛ ذاكرة رئيسية ← إخراج.</ar></li><li><en>The control unit executes the computer’s instructions and issues commands to each function; the arithmetic unit performs calculations.</en><ar>وحدة التحكم تنفّذ تعليمات الكمبيوتر وتصدر أوامر لكل وظيفة؛ وحدة الحساب تؤدي العمليات الحسابية.</ar></li><li><en>An <b>interface</b> mediates the exchange of information and connects the main computer and peripherals.</en><ar>الـ <b>Interface</b> مكوّن وسيط يسهّل تبادل المعلومات ويوصّل الكمبيوتر الرئيسي بالأجهزة الطرفية.</ar></li></ul>
+<h3><en>Book practice (tap to reveal)</en><ar>تدريبات الكتاب (اضغط لإظهار الإجابة)</ar></h3>
+<details><summary><en>Fill the computer diagram: control, arithmetic, input, main memory, secondary memory, output</en><ar>املأ مخطط الكمبيوتر: تحكم، حساب، إدخال، رئيسية، ثانوية، إخراج</ar></summary><en>Control + Arithmetic = CPU; Input → Main memory → Output; Secondary memory is linked to main memory; control commands go to all.</en><ar>التحكم + الحساب = CPU؛ الإدخال ← الذاكرة الرئيسية ← الإخراج؛ الثانوية متصلة بالرئيسية؛ أوامر التحكم تصل للجميع.</ar></details>
+<details><summary><en>Classify: Display, HDD, Keyboard, CPU, Main memory, Printer, USB memory, Mouse</en><ar>صنّف: شاشة، HDD، كيبورد، CPU، ذاكرة رئيسية، طابعة، USB، ماوس</ar></summary><en>Output: Display, Printer · Secondary: HDD, USB memory · Input: Keyboard, Mouse · Control+Arithmetic: CPU · Main memory: Main memory.</en><ar>إخراج: شاشة، طابعة · ثانوية: HDD وUSB · إدخال: كيبورد وماوس · تحكم+حساب: CPU · رئيسية: الذاكرة الرئيسية.</ar></details>
+<details><summary><en>“__ is called main memory and exchanges data directly with the CPU. __ is also called secondary memory.”</en><ar>“__ تسمى الذاكرة الرئيسية وتتبادل البيانات مع CPU مباشرة. __ تسمى الثانوية.”</ar></summary><en>Memory · Storage.</en><ar>Memory · Storage.</ar></details>
+<details><summary><en>Which are peripheral devices: Display, SSD, Memory, CPU, Keyboard, USB memory?</en><ar>أيها أجهزة طرفية: شاشة، SSD، Memory، CPU، كيبورد، USB؟</ar></summary><en>Display, SSD, Keyboard, USB memory (memory and CPU are inside the computer).</en><ar>الشاشة وSSD والكيبورد وUSB (الذاكرة والـ CPU داخل الكمبيوتر).</ar></details>
+<details><summary><en>Match interface: keyboard · router · audio equipment</en><ar>طابق الواجهة: كيبورد · راوتر · معدات صوت</ar></summary><en>Keyboard → USB · Router → Ethernet · Audio equipment → HDMI.</en><ar>كيبورد ← USB · راوتر ← Ethernet · معدات صوت ← HDMI.</ar></details>
+<details><summary><en>Which describes the control unit?</en><ar>أيها يصف وحدة التحكم؟</ar></summary><en>It executes the computer’s instructions and issues commands to each function.</en><ar>تنفّذ تعليمات الكمبيوتر وتصدر أوامر لكل وظيفة.</ar></details>
+</section><section id="l2"><h2><en>Lesson 2: Computer Software</en><ar>الدرس 2: برامج الكمبيوتر</ar></h2>
+<div class="cd df"><b>Software</b>: <en>programs and data that run on hardware. Hardware = body, software = brain.</en><ar>البرامج والبيانات التي تعمل على الأجهزة. الأجهزة = الجسم، والبرامج = العقل.</ar></div>
+<h3><en>Tap a layer</en><ar>اضغط على طبقة</ar></h3>
+<svg class="fg" viewBox="0 0 700 230" role="img" aria-label="Software layers">
+<g class="bx" data-i="app"><rect x="60" y="10" width="580" height="55" rx="10"/><text class="e" x="350" y="43" text-anchor="middle">Application software (Word, Excel)</text><text class="r" x="350" y="43" text-anchor="middle">برامج التطبيقات (Word, Excel)</text></g>
+<g class="bx" data-i="sys"><rect x="60" y="78" width="580" height="65" rx="10"/><text class="e" x="350" y="105" text-anchor="middle">System software: OS (Windows, macOS, Android) + Drivers</text><text class="r" x="350" y="105" text-anchor="middle">برمجيات النظام: نظام التشغيل + Drivers</text><text class="e" x="350" y="127" text-anchor="middle" style="font-size:11px">Task · Memory · File management</text><text class="r" x="350" y="127" text-anchor="middle" style="font-size:11px">إدارة المهام · الذاكرة · الملفات</text></g>
+<g class="bx" data-i="hw"><rect x="60" y="156" width="580" height="55" rx="10"/><text class="e" x="350" y="189" text-anchor="middle">Hardware: CPU · memory · storage · peripherals</text><text class="r" x="350" y="189" text-anchor="middle">الأجهزة: CPU · ذاكرة · تخزين · أجهزة طرفية</text></g></svg>
+<div class="cd df"><b>Device driver</b>: <en>controls communication between a connected device (e.g. printer) and the software on the computer.</en><ar>برنامج يتحكم في الاتصال بين جهاز متصل (زي الطابعة) والبرامج على الكمبيوتر.</ar></div>
+<h3><en>True or false?</en><ar>صح أم خطأ؟</ar></h3>
+<div class="cd" id="tf"></div>
+<div class="cd wn"><en>⚠️ Phones DO have an OS (iOS / Android) · Word & Excel are applications, not operating systems.</en><ar>⚠️ الموبايل فيه نظام تشغيل (iOS / Android) · Word وExcel تطبيقات مش أنظمة تشغيل.</ar></div>
+<h3><en>Compare</en><ar>قارن</ar></h3>
+<div class="tw"><table><tr><th></th><th>System software</th><th>Application software</th></tr><tr><td class="l"><en>Purpose</en><ar>الغرض</ar></td><td class="l"><en>Needed to operate the hardware</en><ar>لازم لتشغيل الأجهزة</ar></td><td class="l"><en>Specific tasks for the user</en><ar>مهام محددة للمستخدم</ar></td></tr><tr><td class="l"><en>Examples</en><ar>أمثلة</ar></td><td class="l">Windows, macOS, Android OS, Drivers</td><td class="l">Word processor, Spreadsheet</td></tr><tr><td class="l"><en>Runs</en><ar>يعمل</ar></td><td class="l"><en>Directly on hardware</en><ar>مباشرة على الأجهزة</ar></td><td class="l"><en>On top of system software</en><ar>فوق برمجيات النظام</ar></td></tr></table></div>
+<div class="cd df"><en>The OS is a type of system software responsible for the computer’s basic functions: <b>task management, memory management, file management</b>. Application software is also known as “apps”. A driver is also called simply a “driver”.</en><ar>نظام التشغيل نوع من برمجيات النظام مسؤول عن الوظائف الأساسية: <b>إدارة المهام والذاكرة والملفات</b>. برامج التطبيقات تُعرف أيضًا بـ “apps”. والـ driver يُسمى ببساطة “driver”.</ar></div>
+<h3><en>Book practice (tap to reveal)</en><ar>تدريبات الكتاب</ar></h3>
+<details><summary><en>Types of software: __ software and __ software; __ includes e.g. Windows and macOS</en><ar>أنواع البرامج: برامج __ و__؛ و__ تتضمن Windows وmacOS</ar></summary><en>System · Application · the system software (operating system).</en><ar>النظام · التطبيقات · برمجيات النظام (نظام التشغيل).</ar></details>
+<details><summary><en>Term for software that controls devices connected to a computer?</en><ar>اسم البرنامج الذي يتحكم في الأجهزة المتصلة بالكمبيوتر؟</ar></summary>Device driver.</details>
+<details><summary><en>OS (a) or application (b)? A) program for a specific purpose · B) controls software and hardware · C) word processor/spreadsheet · D) part of system software</en><ar>OS (a) أم تطبيق (b)؟ أ) لغرض محدد · ب) يتحكم في البرامج والأجهزة · ج) معالج نصوص/جداول · د) من برمجيات النظام</ar></summary>A: b · B: a · C: b · D: a</details>
+<details><summary><en>Classify: Memory, Spreadsheet, Windows, CPU, macOS, Document processor</en><ar>صنّف: Memory، Spreadsheet، Windows، CPU، macOS، معالج مستندات</ar></summary><en>OS: Windows, macOS · Hardware: Memory, CPU · Application: Spreadsheet, Document processor.</en><ar>OS: Windows وmacOS · أجهزة: Memory وCPU · تطبيق: Spreadsheet ومعالج المستندات.</ar></details>
+<details><summary><en>Which is correct about device drivers?</en><ar>أيها صحيح عن الـ drivers؟</ar></summary><en>A program that controls communication between devices connected to the computer and the software.</en><ar>برنامج يتحكم في الاتصال بين الأجهزة المتصلة بالكمبيوتر والبرمجيات.</ar></details>
+</section><section id="l3"><h2><en>Lesson 3: Logic Circuits</en><ar>الدرس 3: الدوائر المنطقية</ar></h2>
+<div class="gr"><div class="cd df"><b>Logical operations</b><br><en>Operations using only 0 and 1. In computers 1 = true, 0 = false.</en><ar>عمليات بـ 0 و1 فقط. في الكمبيوتر 1 = صحيح، 0 = خطأ.</ar></div>
+<div class="cd df"><b>Logic circuit · Truth table</b><br><en>A circuit that performs logical operations; the table lists every input/output combination.</en><ar>دائرة تنفذ عمليات منطقية؛ والجدول يعرض كل تركيبات المدخلات والمخرجات.</ar></div></div>
+<h3>🔬 <en>Gate lab: flip the inputs, light the lamp</en><ar>معمل البوابات: غيّر المدخلات وأضئ اللمبة</ar></h3>
+<div class="cd"><div class="row"><select id="gs"><option>AND</option><option>OR</option><option>NOT</option></select>
+<button class="bt" id="ga">A = 0</button><button class="bt" id="gb">B = 0</button><svg viewBox="0 0 80 50" width="130" height="80" id="gsv"></svg><span class="lamp" id="lp">💡</span></div>
+<p class="row" id="gd"></p><div class="tw"><table id="tt"></table></div></div>
+<div class="cd tp"><en>AND = a door needing two keys together · OR = a lamp with two switches, either works · NOT = a flip switch.</en><ar>AND = باب بمفتاحين لازم الاتنين معًا · OR = لمبة بمفتاحين وأي واحد يشغّلها · NOT = زر عكس.</ar></div>
+<h3><en>Worked example from the book</en><ar>مثال من الكتاب</ar></h3>
+<div class="cd"><en>C = A AND B, D = NOT B, X = C OR D → X = 1, 0, 1, 1 for AB = 00, 01, 10, 11.</en><ar>C = A AND B، D = NOT B، X = C OR D ← X = 1، 0، 1، 1 عند AB = 00، 01، 10، 11.</ar>
+<div class="tw"><table><tr><th>A</th><th>B</th><th>C</th><th>D</th><th>X</th></tr><tr><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td></tr><tr><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td></tr><tr><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td></tr><tr><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td></tr></table></div></div>
+<h3>Half adder · Full adder</h3>
+<div class="cd df"><b>Half adder</b>: <en>adds two single-digit numbers using AND, OR, NOT → S (sum) and C (carry). 1+1 = 10, so S=0, C=1.</en><ar>تجمع رقمين من خانة واحدة بـ AND وOR وNOT ← S (الناتج) وC (الحمل). 1+1 = 10 يعني S=0 وC=1.</ar></div>
+<div class="cd df"><b>Full adder</b>: <en>also takes the carry from the lower bit (Cin) and gives a carry to the higher bit (Cout). Built from two half adders + an OR gate.</en><ar>تحسب كمان الحمل من الخانة الأدنى (Cin) وتعطي حمل للأعلى (Cout). مكوّنة من دائرتي جمع نصفي + بوابة OR.</ar></div>
+<svg class="fg" viewBox="0 0 700 150" role="img" aria-label="Full adder" style="color:var(--tx)">
+<text x="12" y="40">A</text><text x="12" y="75">B</text><text x="5" y="125">Cin</text>
+<g class="bx"><rect x="70" y="25" width="140" height="62" rx="8"/><text x="140" y="62" text-anchor="middle">Half adder 1</text></g>
+<g class="bx"><rect x="280" y="75" width="140" height="62" rx="8"/><text x="350" y="112" text-anchor="middle">Half adder 2</text></g>
+<g class="bx"><rect x="500" y="15" width="70" height="40" rx="8"/><text x="535" y="40" text-anchor="middle">OR</text></g>
+<g class="s"><path d="M35 40H70M35 75H70M35 125H280M210 40H500M210 80H280M420 100H650M420 118H460V45H500M570 35H650" marker-end="url(#ar)"/></g>
+<text x="655" y="104">S</text><text x="655" y="39">Cout</text></svg>
+<div class="cd"><div class="row"><b>Full adder lab:</b><button class="bt" data-f="a">A=0</button><button class="bt" data-f="b">B=0</button><button class="bt" data-f="c">Cin=0</button><span id="fe"></span><span class="out" id="fo"></span></div></div>
+<div class="cd wn"><en>⚠️ AND needs ALL inputs = 1 · list rows as 00, 01, 10, 11 · don’t confuse S (sum) with C (carry).</en><ar>⚠️ AND تحتاج كل المدخلات = 1 · رتّب الصفوف 00، 01، 10، 11 · لا تخلط بين S (الناتج) وC (الحمل).</ar></div>
+<h3><en>Gate names · half adder step by step</en><ar>أسماء البوابات · الجمع النصفي خطوة بخطوة</ar></h3>
+<div class="cd df"><en><b>AND</b> = logical conjunction circuit (1 only if all inputs are 1) · <b>OR</b> = logical disjunction circuit (1 if at least one input is 1) · <b>NOT</b> = inverter circuit (outputs the opposite).</en><ar><b>AND</b> = دائرة الاقتران المنطقي (1 فقط لو كل المدخلات 1) · <b>OR</b> = دائرة الانفصال المنطقي (1 لو مدخل واحد على الأقل 1) · <b>NOT</b> = الدائرة العاكسة (تخرج العكس).</ar></div>
+<div class="tw"><table><tr><th>A</th><th>B</th><th>A OR B</th><th>A AND B</th><th>NOT(A AND B)</th><th>S = (A OR B) AND NOT(A AND B)</th><th>C = A AND B</th></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr><tr><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td></tr><tr><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td></tr></table></div>
+<p><en>One way to build a half adder from AND, OR and NOT gates.</en><ar>طريقة لبناء الجمع النصفي من بوابات AND وOR وNOT.</ar></p>
+<h3><en>Book practice (tap to reveal)</en><ar>تدريبات الكتاب</ar></h3>
+<details><summary><en>Combined circuit with C = A AND B, D = NOT B, X = C OR D: truth table of X?</en><ar>دائرة C = A AND B، D = NOT B، X = C OR D: جدول X؟</ar></summary>X = 1, 0, 1, 1 (A OR NOT B).</details>
+<details><summary><en>Half adder: A=0, B=1 → S, C?</en><ar>جمع نصفي: A=0، B=1 ← S وC؟</ar></summary>S = 1, C = 0.</details>
+<details><summary><en>Half adder: A=1, B=1 → S, C?</en><ar>جمع نصفي: A=1، B=1 ← S وC؟</ar></summary>S = 0, C = 1.</details>
+<details><summary><en>Full adder: A=1, B=1, Cin=0 → S, Cout?</en><ar>جمع كامل: A=1، B=1، Cin=0 ← S وCout؟</ar></summary><en>Half adder 1: S1=0, C1=1 · Half adder 2 (S1, Cin): S=0, C2=0 · Cout = C1 OR C2 = 1.</en><ar>نصفي 1: S1=0، C1=1 · نصفي 2 (S1، Cin): S=0، C2=0 · Cout = C1 OR C2 = 1.</ar></details>
+<details><summary><en>Full adder: A=1, B=0, Cin=1 → S, Cout?</en><ar>جمع كامل: A=1، B=0، Cin=1 ← S وCout؟</ar></summary><en>S1=1, C1=0 · second half adder (1,1): S=0, C2=1 · Cout = 0 OR 1 = 1.</en><ar>S1=1، C1=0 · النصفي الثاني (1,1): S=0، C2=1 · Cout = 1.</ar></details>
+</section><section id="kp"><h2>⭐ <en>Key points</en><ar>أهم النقاط</ar></h2>
+<div class="gr">
+<div class="cd k"><b>1 · <en>Computer Configuration</en><ar>بنية الكمبيوتر</ar></b><ul>
+<li><en>5 components: control, arithmetic, storage, input, output.</en><ar>5 مكونات: تحكم، حساب، تخزين، إدخال، إخراج.</ar></li>
+<li><en><b>CPU</b> = control + arithmetic.</en><ar><b>CPU</b> = تحكم + حساب.</ar></li>
+<li><en>Main memory: temporary, talks to CPU. Secondary (HDD, SSD, USB): long-term.</en><ar>الرئيسية: مؤقتة وتتعامل مع CPU. الثانوية (HDD، SSD، USB): طويلة المدى.</ar></li>
+<li><en>Output: Display, Printer. Input: Keyboard, Mouse, Scanner.</en><ar>إخراج: شاشة، طابعة. إدخال: كيبورد، ماوس، ماسح.</ar></li>
+<li><en>USB = peripherals · HDMI = video+audio · Ethernet = wired LAN.</en><ar>USB = طرفيات · HDMI = صوت+فيديو · Ethernet = شبكة سلكية.</ar></li></ul></div>
+<div class="cd k"><b>2 · <en>Computer Software</en><ar>برامج الكمبيوتر</ar></b><ul>
+<li><en>Hardware = physical; software = programs and data.</en><ar>Hardware = مادي؛ Software = برامج وبيانات.</ar></li>
+<li><en>System software is needed to run hardware; the OS is one type (Windows, macOS, Android).</en><ar>برمجيات النظام لازمة لتشغيل الأجهزة؛ والـ OS نوع منها.</ar></li>
+<li><en>OS manages tasks, memory, files.</en><ar>الـ OS يدير المهام والذاكرة والملفات.</ar></li>
+<li><en>Applications run on system software (Word, Excel).</en><ar>التطبيقات تعمل فوق برمجيات النظام (Word, Excel).</ar></li>
+<li><en>Driver: controls communication between a device and software.</en><ar>الـ Driver يتحكم في الاتصال بين الجهاز والبرامج.</ar></li></ul></div>
+<div class="cd k"><b>3 · <en>Logic Circuits</en><ar>الدوائر المنطقية</ar></b><ul>
+<li><en>1 = true, 0 = false. Truth table lists all input/output combinations.</en><ar>1 = صحيح، 0 = خطأ. جدول الصواب يعرض كل التركيبات.</ar></li>
+<li><en>AND: 1 only if all inputs are 1 · OR: 1 if at least one is 1 · NOT: opposite.</en><ar>AND: 1 لو كلهم 1 · OR: 1 لو واحد على الأقل · NOT: العكس.</ar></li>
+<li><en>Half adder: adds single digits → S and C. 1+1: S=0, C=1.</en><ar>الجمع النصفي: يجمع خانتين → S وC. 1+1: S=0، C=1.</ar></li>
+<li><en>Full adder: adds Cin → S and Cout (2 half adders + OR).</en><ar>الجمع الكامل: يضيف Cin → S وCout (نصفيين + OR).</ar></li></ul></div></div></section><section id="ch"><h2>📌 <en>Smart cheat sheet</en><ar>ورقة الغش الذكية</ar></h2>
+<div class="tw"><table><tr><th><en>Remember</en><ar>افتكر</ar></th><th><en>Trick</en><ar>حيلة</ar></th></tr>
+<tr><td>CPU</td><td><en>2 units: control + arithmetic</en><ar>وحدتين: تحكم + حساب</ar></td></tr>
+<tr><td>Main / Secondary</td><td><en>Desk (temporary) / Library (permanent)</en><ar>سطح المكتب (مؤقت) / المكتبة (دائمة)</ar></td></tr>
+<tr><td>SSD, USB</td><td><en>Storage, never output</en><ar>تخزين مش إخراج</ar></td></tr>
+<tr><td>Phone OS</td><td>Android / iOS</td></tr>
+<tr><td>AND / OR</td><td><en>AND = all · OR = any</en><ar>AND = الكل · OR = أي واحد</ar></td></tr>
+<tr><td>Truth table rows</td><td>00 · 01 · 10 · 11</td></tr>
+<tr><td>S vs C</td><td><en>S = sum, C = carry. 1+1 = 10</en><ar>S = الناتج، C = الحمل. 1+1 = 10</ar></td></tr></table></div>
+<div class="cd wn"><en>⚠️ Top traps: SSD as output · CPU as one unit · “phones have no OS” · mixing S and C.</en><ar>⚠️ أشهر الفخاخ: SSD كإخراج · CPU وحدة واحدة · «الموبايل مفيهوش OS» · الخلط بين S وC.</ar></div></section><section id="fl"><h2>🃏 <en>Flashcards</en><ar>بطاقات المراجعة</ar></h2>
+<div class="cd"><div class="bar"><i id="pb"></i></div><p class="row"><en>Known:</en><ar>أعرفها:</ar> <span class="out" id="kn">0</span> / <span id="btt">0</span></p>
+<div class="fc" id="fc"></div><div class="row"><button class="bt" id="fk">✓ <en>I know it</en><ar>أعرفها</ar></button><button class="bt" id="fr">↻ <en>Review again</en><ar>راجعها تاني</ar></button></div>
+<p class="row" style="color:var(--mu)"><en>Tap the card to flip.</en><ar>اضغط على البطاقة لتقلبها.</ar></p></div></section><section id="qz"><h2>🎯 <en>Quiz yourself</en><ar>اختبر نفسك</ar></h2><div id="qb"></div><div class="cd tp row"><b><en>Score:</en><ar>النتيجة:</ar></b> <span class="out" id="sc">0 / 8</span></div></section><section id="bqz"><h2>🎯 <en>Most expected questions</en><ar>الأسئلة الأكثر توقعًا</ar></h2><div id="bqb"></div>
+<div class="cd tp row"><b><en>Score:</en><ar>النتيجة:</ar></b><span class="out" id="bsc"></span></div></section>
+</main>
+<footer><en>Source: Ministry of Education textbook, Grade 10 ICT · Unit 7, Lessons 1–3</en><ar>المرجع: الكتاب الوزاري – أولى ثانوي · الوحدة 7، الدروس 1–3</ar></footer>
+<script>
+var $=function(s){return document.querySelector(s)},$$=function(s){return document.querySelectorAll(s)};
+var L="en";function T(p){return L=="en"?p[0]:p[1]}
+function sw(){document.documentElement.lang=L;document.documentElement.dir=L=="en"?"ltr":"rtl";$("#lt").textContent=L=="en"?"العربية":"English";rg();rq();rtf();window.rB&&rB()}
+$("#lt").onclick=function(){L=L=="en"?"ar":"en";sw()};
+var INFO={cpu:["CPU = Control unit (directs everything with commands) + Arithmetic unit (calculates).","CPU = وحدة التحكم (تدير الكل بالأوامر) + وحدة الحساب (تحسب)."],
+in:["Input device: brings data in from outside (keyboard, mouse, scanner).","جهاز الإدخال: يُدخل البيانات من الخارج (كيبورد، ماوس، ماسح)."],
+mem:["Main memory (RAM): temporary, fast, talks directly to the CPU.","الذاكرة الرئيسية (RAM): مؤقتة وسريعة وتتعامل مع الـ CPU مباشرة."],
+out:["Output device: sends information out (display, printer).","جهاز الإخراج: يُخرج المعلومات (شاشة، طابعة)."],
+sec:["Secondary memory: long-term, large (hard disk, SSD, USB).","الذاكرة الثانوية: طويلة المدى وكبيرة (هارد، SSD، USB)."],
+app:["Application software: runs ON TOP of system software to do a specific task (Word, Excel).","برامج التطبيقات: تعمل فوق برمجيات النظام لمهمة محددة (Word, Excel)."],
+sys:["System software: needed to run hardware. The OS (Windows, macOS, Android) manages tasks, memory and files. Drivers talk to devices.","برمجيات النظام: لازمة لتشغيل الأجهزة. نظام التشغيل يدير المهام والذاكرة والملفات، والـ Drivers تتواصل مع الأجهزة."],
+hw:["Hardware: the physical parts everything else runs on.","الأجهزة: الأجزاء المادية اللي كل شيء بيشتغل عليها."]};
+var cur=null;function show(k){cur=k;$$(".bx").forEach(function(x){x.classList.toggle("hl",x.dataset.i==k)});$("#ip").innerHTML="<en>"+INFO[k][0]+"</en><ar>"+INFO[k][1]+"</ar>"}
+$$("[data-i]").forEach(function(x){x.onclick=function(){show(x.dataset.i)}});
+var ST=[["in","Type “A” on the keyboard (input).","اكتب الحرف A على الكيبورد (إدخال)."],["mem","“A” goes to main memory.","الحرف يذهب للذاكرة الرئيسية."],["cpu","CPU processes it; the control unit gives commands.","الـ CPU يعالجه ووحدة التحكم تصدر الأوامر."],["out","“A” appears on the display (output).","يظهر الحرف على الشاشة (إخراج)."],["sec","Press Save: stored on the SSD (secondary).","اضغط حفظ: يُخزّن على SSD (الثانوية)."]],si=0;
+$("#run").onclick=function(){var s=ST[si%5];$$(".bx").forEach(function(x){x.classList.toggle("hl",x.dataset.i==s[0])});$("#ip").innerHTML="<b>"+(si%5+1)+"/5</b> <en>"+s[1]+"</en><ar>"+s[2]+"</ar>";si++}
+var DV=[["Mouse","الماوس","i"],["Printer","الطابعة","o"],["SSD","SSD","s"],["Keyboard","الكيبورد","i"],["Display","الشاشة","o"],["USB drive","فلاشة USB","s"],["Scanner","الماسح","i"],["Hard disk","الهارد","s"]],di=0,gsc=0;
+function rg(){$("#gi").innerHTML="";var d=DV[di%8];$("#gi").innerHTML="<b>"+T([d[0],d[1]])+"</b>";
+$("#gc").innerHTML=["i","o","s"].map(function(c,n){return '<button class="bt" data-c="'+c+'">'+T([["Input","Output","Storage"][n],["إدخال","إخراج","تخزين"][n]])+"</button>"}).join("");
+$$("#gc button").forEach(function(b){b.onclick=function(){var ok=b.dataset.c==d[2];b.classList.add(ok?"ok":"no");if(ok)gsc++;$("#gm").innerHTML=T([ok?"✅ Correct! ":"❌ Not quite. ",ok?"✅ صح! ":"❌ مش دقيق. "])+T(["Score ","النتيجة "])+gsc;setTimeout(function(){di++;rg()},ok?500:900)}})}
+var TF=[["An OS is a type of system software.","نظام التشغيل نوع من برمجيات النظام.",1],["Smartphones have no operating system.","الهواتف الذكية ليس لها نظام تشغيل.",0],["Applications cannot run without system software.","التطبيقات لا تعمل بدون برمجيات النظام.",1],["Application software controls the hardware directly.","برامج التطبيقات تتحكم في الأجهزة مباشرة.",0]];
+function rtf(){$("#tf").innerHTML=TF.map(function(t,i){return "<p><b>"+T([t[0],t[1]])+"</b> <button class='bt' data-t='"+i+"|1'>✓</button><button class='bt' data-t='"+i+"|0'>✗</button></p>"}).join("");
+$$("[data-t]").forEach(function(b){b.onclick=function(){var p=b.dataset.t.split("|");var ok=TF[p[0]][2]==p[1];b.classList.add(ok?"ok":"no")}})}
+var gt={AND:[function(a,b){return a&b},"#g-and"],OR:[function(a,b){return a|b},"#g-or"],NOT:[function(a){return 1-a},"#g-not"]},A=0,B=0;
+function gl(){var g=$("#gs").value,f=gt[g][0],n=g=="NOT",r=f(A,B);$("#gb").style.display=n?"none":"";$("#ga").textContent="A = "+A;$("#gb").textContent="B = "+B;
+$("#gsv").innerHTML='<use href="'+gt[g][1]+'"/>';$("#lp").classList.toggle("on",!!r);$("#gd").innerHTML="X = <span class='out'>"+r+"</span>";
+var h="<tr><th>A</th>"+(n?"":"<th>B</th>")+"<th>X</th></tr>";(n?[[0],[1]]:[[0,0],[0,1],[1,0],[1,1]]).forEach(function(c){var on=c[0]==A&&(n||c[1]==B);h+="<tr"+(on?" class='cur'":"")+"><td>"+c[0]+"</td>"+(n?"":"<td>"+c[1]+"</td>")+"<td>"+f(c[0],c[1])+"</td></tr>"});$("#tt").innerHTML=h}
+$("#gs").onchange=gl;$("#ga").onclick=function(){A^=1;gl()};$("#gb").onclick=function(){B^=1;gl()};gl();
+var F={a:0,b:0,c:0},N={a:"A",b:"B",c:"Cin"};
+function fl(){var t=F.a+F.b+F.c;$("#fe").textContent=F.a+" + "+F.b+" + "+F.c+" = "+t.toString(2);$("#fo").textContent="Cout="+(t>1?1:0)+"  S="+t%2}
+$$("[data-f]").forEach(function(x){x.onclick=function(){var k=x.dataset.f;F[k]^=1;x.textContent=N[k]+"="+F[k];x.classList.toggle("on",!!F[k]);fl()}});fl();
+var Q=[[["The CPU consists of…","الـ CPU يتكون من…"],[["Control + Arithmetic units","وحدة التحكم + الحساب"],["Memory + Storage","ذاكرة + تخزين"],["Input + Output","إدخال + إخراج"]],0],
+[["Which is an output device?","أي منها جهاز إخراج؟"],[["Printer","الطابعة"],["Scanner","الماسح"],["SSD","SSD"]],0],
+[["Which memory is temporary?","أي ذاكرة مؤقتة؟"],[["Main memory (RAM)","الرئيسية (RAM)"],["SSD","SSD"],["Hard disk","الهارد"]],0],
+[["One cable for video and audio:","كابل واحد للفيديو والصوت:"],[["USB","USB"],["HDMI","HDMI"],["Ethernet","Ethernet"]],1],
+[["Windows is…","Windows هو…"],[["Application software","برنامج تطبيقي"],["An operating system","نظام تشغيل"],["Hardware","جهاز"]],1],
+[["A program linking a device to the software:","برنامج يربط الجهاز بالبرامج:"],[["Device driver","Device driver"],["Spreadsheet","جدول بيانات"],["Interface","Interface"]],0],
+[["An AND gate outputs 1 when…","بوابة AND تخرج 1 عندما…"],[["any input is 1","أي مدخل = 1"],["all inputs are 1","كل المدخلات = 1"],["inputs are 0","المدخلات = 0"]],1],
+[["Half adder, A=1 and B=1 gives…","جمع نصفي، A=1 وB=1 يعطي…"],[["S=1, C=0","S=1، C=0"],["S=0, C=1","S=0، C=1"],["S=1, C=1","S=1، C=1"]],1]],qs={};
+function rq(){$("#qb").innerHTML=Q.map(function(q,i){return "<div class='cd'><b>"+(i+1)+". "+T(q[0])+"</b><div class='row'>"+q[1].map(function(o,j){return "<button class='bt"+(qs[i]===undefined?"":(j==q[2]?" ok":(qs[i]==j?" no":"")))+"' data-q='"+i+"|"+j+"'>"+T(o)+"</button>"}).join("")+"</div></div>"}).join("");
+var s=0;for(var k in qs)if(qs[k]==Q[k][2])s++;$("#sc").textContent=s+" / 8";
+$$("[data-q]").forEach(function(b){b.onclick=function(){var p=b.dataset.q.split("|");if(qs[p[0]]===undefined){qs[p[0]]=+p[1];rq()}}})}
+sw();
+
+var PG={home:["home"],l1:["l1"],l2:["l2"],l3:["l3"],sum:["kp","ch"],fl:["fl"],pr:["qz","bqz"]};
+function go(p){document.querySelectorAll("main>section").forEach(function(s){s.style.display="none"});PG[p].forEach(function(i){document.getElementById(i).style.display="block"});document.querySelectorAll("nav a").forEach(function(a){a.classList.toggle("on",a.dataset.p==p)});window.scrollTo(0,0)}
+go("home");
+</script>
+<script>(function(){
+var $=function(s){return document.querySelector(s)},$$=function(s){return document.querySelectorAll(s)};
+var FC=[["CPU consists of?","الـ CPU يتكون من؟","Control unit + Arithmetic unit","وحدة التحكم + وحدة الحساب"],
+["Main memory","الذاكرة الرئيسية","Temporary storage; exchanges data directly with the CPU","تخزين مؤقت وتتبادل البيانات مع CPU مباشرة"],
+["Secondary memory","الذاكرة الثانوية","Long-term storage: HDD, SSD, USB","تخزين طويل المدى: HDD، SSD، USB"],
+["Output devices","أجهزة الإخراج","Display, Printer","الشاشة والطابعة"],
+["Interface","Interface (الواجهة)","Mediates information exchange between the computer and peripherals","وسيط لتبادل المعلومات بين الكمبيوتر والأجهزة الطرفية"],
+["HDMI","HDMI","One cable for video, audio and data","كابل واحد لفيديو وصوت وبيانات"],
+["Ethernet","Ethernet","Wired LAN standard (hubs, routers)","معيار الشبكة السلكية (Hub, Router)"],
+["Operating system","نظام التشغيل","System software for basic functions: task, memory, file management","برمجيات نظام للوظائف الأساسية: إدارة المهام والذاكرة والملفات"],
+["Application software","برامج التطبيقات","Runs on top of system software: Word, Excel","تعمل فوق برمجيات النظام: Word, Excel"],
+["Device driver","Device driver","Controls communication between a connected device and software","يتحكم في الاتصال بين الجهاز المتصل والبرامج"],
+["AND gate","بوابة AND","Outputs 1 only when all inputs are 1","تخرج 1 فقط لما كل المدخلات 1"],
+["OR gate","بوابة OR","Outputs 1 if at least one input is 1","تخرج 1 لو مدخل واحد على الأقل 1"],
+["Half adder: 1 + 1","الجمع النصفي: 1 + 1","S = 0, C = 1","S = 0، C = 1"],
+["Full adder","الجمع الكامل","Considers carry from the lower bit (Cin) and to the higher bit (Cout)","يحسب الحمل من الخانة الأدنى (Cin) وللأعلى (Cout)"]],fi=0,fb=false,kn={};
+function rf(){var c=FC[fi%FC.length];$("#fc").className="fc"+(fb?" bk":"");$("#fc").innerHTML=fb?T([c[2],c[3]]):"<b>"+T([c[0],c[1]])+"</b>";var n=Object.keys(kn).length;$("#kn").textContent=n;$("#btt").textContent=FC.length;$("#pb").style.width=n/FC.length*100+"%"}
+$("#fc").onclick=function(){fb=!fb;rf()};
+function nx(k){if(k)kn[fi%FC.length]=1;else delete kn[fi%FC.length];fb=false;var t=0;do{fi++;t++}while(kn[fi%FC.length]&&t<FC.length);rf()}
+$("#fk").onclick=function(){nx(1)};$("#fr").onclick=function(){nx(0)};
+var TF=[["True","صح"],["False","خطأ"]];
+var Q=[[["The CPU = control unit + arithmetic unit.","الـ CPU = وحدة التحكم + وحدة الحساب."],TF,0],
+[["Which is an output device?","أي منها جهاز إخراج؟"],[["Printer","الطابعة"],["Scanner","الماسح"],["SSD","SSD"]],0],
+[["Which memory stores data temporarily?","أي ذاكرة تخزن مؤقتًا؟"],[["Main memory","الرئيسية"],["Hard disk","الهارد"],["USB","USB"]],0],
+[["SSD is an output device.","SSD جهاز إخراج."],TF,1],
+[["Interface for a keyboard:","واجهة الكيبورد:"],[["HDMI","HDMI"],["USB","USB"],["Ethernet","Ethernet"]],1],
+[["Interface for a router (wired LAN):","واجهة الراوتر (شبكة سلكية):"],[["Ethernet","Ethernet"],["HDMI","HDMI"],["USB","USB"]],0],
+[["Smartphones have no operating system.","الهواتف الذكية ليس لها نظام تشغيل."],TF,1],
+[["Which is application software?","أي منها برنامج تطبيقي؟"],[["Spreadsheet","جداول البيانات"],["Windows","Windows"],["macOS","macOS"]],0],
+[["The OS manages…","نظام التشغيل يدير…"],[["Tasks, memory, files","المهام والذاكرة والملفات"],["Only the screen","الشاشة فقط"],["Only games","الألعاب فقط"]],0],
+[["A device driver controls communication between…","الـ driver يتحكم في الاتصال بين…"],[["a device and software","جهاز وبرامج"],["two users","مستخدمين"],["two files","ملفين"]],0],
+[["AND outputs 1 when…","AND تخرج 1 عندما…"],[["all inputs are 1","كل المدخلات 1"],["any input is 1","أي مدخل 1"],["no input is 1","لا مدخل 1"]],0],
+[["NOT with input 1 gives…","NOT مع مدخل 1 تعطي…"],[["0","0"],["1","1"],["2","2"]],0],
+[["Half adder A=1, B=1:","جمع نصفي A=1، B=1:"],[["S=1, C=0","S=1، C=0"],["S=0, C=1","S=0، C=1"],["S=1, C=1","S=1، C=1"]],1],
+[["A full adder is built from…","الجمع الكامل يتكون من…"],[["2 half adders + OR","نصفيين + OR"],["3 NOT gates","3 NOT"],["1 AND only","AND فقط"]],0]],qs={};
+function rq(){$("#bqb").innerHTML=Q.map(function(q,i){return "<div class='cd'><b>"+(i+1)+". "+T(q[0])+"</b><div class='row'>"+q[1].map(function(o,j){return "<button class='bt"+(qs[i]===undefined?"":(j==q[2]?" ok":(qs[i]==j?" no":"")))+"' data-bq='"+i+"|"+j+"'>"+T(o)+"</button>"}).join("")+"</div></div>"}).join("");
+var s=0;for(var k in qs)if(qs[k]==Q[k][2])s++;$("#bsc").textContent=s+" / "+Q.length;
+$$("[data-bq]").forEach(function(b){b.onclick=function(){var p=b.dataset.bq.split("|");if(qs[p[0]]===undefined){qs[p[0]]=+p[1];rq()}}})}
+window.rB=function(){rf();rq()};rB();})();</script>
+<script>
+(function(){function b(p){return'<en>'+p[0]+'</en><ar>'+p[1]+'</ar>'}
+var X={l1:{m:[
+[['Which one is an OUTPUT device?','أي من التالي جهاز إخراج؟'],['Keyboard','Display','Mouse','Scanner'],1,['The display outputs information.','الشاشة تُخرج المعلومات.']],
+[['The CPU consists of:','تتكون الـ CPU من:'],['Control unit + arithmetic unit','Memory + storage','Input + output unit'],0,['CPU = control unit + arithmetic unit.','CPU = وحدة التحكم + وحدة الحساب.']],
+[['Main memory stores programs and data:','الذاكرة الرئيسية تخزن البرامج والبيانات:'],['temporarily','permanently'],0,['Main memory is temporary; secondary memory is long-term.','الرئيسية مؤقتة والثانوية طويلة المدى.']],
+[['Which is a secondary memory (storage)?','أيها ذاكرة ثانوية (تخزين)؟'],['RAM','SSD','CPU','Display'],1,['SSD, hard disk and USB are secondary memory.','SSD والهارد وUSB ذاكرة ثانوية.']],
+[['The control unit:','وحدة التحكم:'],['performs calculations','executes instructions and issues commands','stores data long-term'],1,['It directs all functions with commands.','تدير كل الوظائف بالأوامر.']],
+[['Which interface carries video AND audio through one cable?','أي واجهة تنقل الفيديو والصوت بكابل واحد؟'],['USB','HDMI','Ethernet'],1,['HDMI.','HDMI.']],
+[['Which standard is used for wired LANs?','أي معيار يُستخدم في الشبكات السلكية المحلية؟'],['HDMI','USB','Ethernet'],2,['Ethernet connects hubs and routers.','Ethernet يربط المحولات وأجهزة التوجيه.']],
+[['Peripheral devices are:','الأجهزة الطرفية هي:'],['devices connected to the computer unit','the CPU itself'],0,['Keyboard, mouse, display, printer…','لوحة المفاتيح، الفأرة، الشاشة، الطابعة…']]],
+w:[[['Name the five major components of a computer.','اذكر المكونات الخمسة الرئيسية للحاسوب.'],['Control unit, arithmetic unit, memory (storage) unit, input unit, output unit.','وحدة التحكم، وحدة الحساب، وحدة التخزين، وحدة الإدخال، وحدة الإخراج.']],
+[['Compare main memory and secondary memory.','قارن بين الذاكرة الرئيسية والثانوية.'],['Main: temporary, fast, talks directly to the CPU. Secondary: long-term, large (hard disk, SSD, USB).','الرئيسية: مؤقتة وسريعة وتتعامل مع الـ CPU مباشرة. الثانوية: طويلة المدى وكبيرة (هارد، SSD، USB).']],
+[['What is an interface? Give three examples.','ما هي الواجهة (Interface)؟ اذكر ثلاثة أمثلة.'],['A component that mediates information exchange between the main unit and peripherals: USB, HDMI, Ethernet.','مكوّن يتوسط تبادل المعلومات بين الوحدة الرئيسية والأجهزة الطرفية: USB وHDMI وEthernet.']]]},
+l2:{m:[
+[['An operating system is:','نظام التشغيل هو:'],['system software','application software'],0,['The OS is a type of system software.','نظام التشغيل نوع من برمجيات النظام.']],
+[['A word processor is:','معالج النصوص هو:'],['system software','application software'],1,['It runs on top of system software.','يعمل فوق برمجيات النظام.']],
+[['A device driver:','برنامج تشغيل الجهاز (Driver):'],['controls communication between a connected device and software','stores files','draws images'],0,['Drivers connect devices with software.','يربط الأجهزة بالبرمجيات.']],
+[['Which is an operating system?','أيها نظام تشغيل؟'],['Excel','macOS','Word','Paint'],1,['macOS (also Windows, Android).','macOS (وأيضًا Windows وAndroid).']],
+[['Application software runs on top of:','برامج التطبيقات تعمل فوق:'],['system software','nothing'],0,['It cannot run without system software.','لا تعمل بدون برمجيات النظام.']],
+[['Smartphones have an operating system.','الهواتف الذكية لها نظام تشغيل.'],['True','False'],0,['iOS and Android.','iOS وAndroid.']],
+[['OS management functions include:','من وظائف إدارة نظام التشغيل:'],['task, memory and file management','printing only'],0,['Task, memory and file management.','إدارة المهام والذاكرة والملفات.']],
+[['Which is hardware?','أيها عتاد (Hardware)؟'],['CPU, memory, storage','Word, Excel'],0,['Hardware = physical parts.','العتاد = الأجزاء المادية.']]],
+w:[[['Differentiate between system software and application software, with examples.','فرّق بين برمجيات النظام وبرامج التطبيقات مع أمثلة.'],['System software is needed to run hardware (Windows, macOS, Android). Application software runs on top of it for a specific task (word processor, spreadsheet).','برمجيات النظام لازمة لتشغيل العتاد (Windows وmacOS وAndroid). برامج التطبيقات تعمل فوقها لمهمة محددة (معالج نصوص، جداول).']],
+[['What is a device driver and why is it needed?','ما هو الـ Driver ولماذا نحتاجه؟'],['A program that controls communication between a connected device and the software on the computer.','برنامج يتحكم في الاتصال بين الجهاز المتصل والبرمجيات على الحاسوب.']],
+[['List the management functions of an OS.','اذكر وظائف الإدارة في نظام التشغيل.'],['Task management, memory management, file management.','إدارة المهام وإدارة الذاكرة وإدارة الملفات.']]]},
+l3:{m:[
+[['An AND gate outputs 1 only when:','بوابة AND تعطي 1 فقط عندما:'],['all inputs are 1','at least one input is 1','the input is 0'],0,['AND = all inputs 1.','AND = كل المدخلات 1.']],
+[['OR gate with inputs 0 and 1 outputs:','بوابة OR بمدخلات 0 و1 تعطي:'],['0','1'],1,['OR = at least one input is 1.','OR = مدخل واحد على الأقل 1.']],
+[['NOT gate with input 1 outputs:','بوابة NOT بمدخل 1 تعطي:'],['0','1'],0,['NOT inverts the input.','NOT تعكس المدخل.']],
+[['AND with inputs 1 and 0 gives:','AND بمدخلات 1 و0 تعطي:'],['0','1'],0,['Not all inputs are 1.','ليست كل المدخلات 1.']],
+[['A truth table shows:','جدول الحقيقة يوضح:'],['all input/output combinations','only the output 1','the circuit price'],0,['Every combination of inputs and outputs.','كل مجموعات المدخلات والمخرجات.']],
+[['Half adder for 1 + 1 gives:','دائرة الجمع النصفي لـ 1 + 1 تعطي:'],['C=0, S=1','C=1, S=0','C=1, S=1'],1,['1 + 1 = 10: carry 1, sum 0.','1+1 = 10: حمل 1 ومجموع 0.']],
+[['A full adder considers:','دائرة الجمع الكامل تأخذ في الاعتبار:'],['carry from the lower bit and carry to the higher bit','only two inputs'],0,['It handles carry-in and carry-out.','تتعامل مع الحمل الداخل والخارج.']],
+[['In computers, “1” is processed as:','في الحاسوب يُعالج الرقم 1 على أنه:'],['true','false'],0,['1 = true, 0 = false.','1 = صحيح، 0 = خطأ.']]],
+w:[[['Complete the truth table of an OR gate.','أكمل جدول الحقيقة لبوابة OR.'],['A,B → X: 0,0 → 0 · 0,1 → 1 · 1,0 → 1 · 1,1 → 1.','A,B ← X: 0,0 ← 0 · 0,1 ← 1 · 1,0 ← 1 · 1,1 ← 1.']],
+[['Find C and S of a half adder when A = 1 and B = 1.','أوجد C وS لدائرة جمع نصفي عندما A = 1 وB = 1.'],['C = 1 (carry), S = 0 (sum).','C = 1 (حمل) وS = 0 (مجموع).']],
+[['Difference between half adder and full adder?','الفرق بين الجمع النصفي والكامل؟'],['Half adder adds two single digits. Full adder also takes the carry from the lower digit and gives a carry to the higher digit.','النصفي يجمع رقمين فقط. الكامل يأخذ أيضًا الحمل من الخانة الأدنى ويعطي حملًا للأعلى.']]]}};
+Object.keys(X).forEach(function(id){var s=document.getElementById(id);if(!s)return;var o=X[id],h='<h3>🎯 '+b(['Most expected questions','أهم الأسئلة المتوقعة'])+'</h3>';
+h+=o.m.map(function(z){return'<details class="cd xq"><summary>'+b(z[0])+'</summary><p style="direction:ltr">'+z[1].map(function(t,i){return i==z[2]?'<b style="color:#12805c">✔ '+t+'</b>':t}).join(' · ')+'</p><p>'+b(z[3])+'</p></details>'}).join('');
+h+='<h3>✍ '+b(['Expected written questions','أسئلة مقالية متوقعة'])+'</h3>'+o.w.map(function(z){return'<details class="cd xq"><summary>'+b(z[0])+'</summary><p>'+b(z[1])+'</p></details>'}).join('');var d=document.createElement('div');d.innerHTML=h;s.appendChild(d)});
+if(location.hash){var h=location.hash.slice(1);if(document.getElementById(h)&&window.go)go(h)}})();
+</script>
+</body>
+</html>

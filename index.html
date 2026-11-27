@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ARCTIQ ICT Hub | منصة ARCTIQ لتكنولوجيا المعلومات</title><meta name="description" content="Interactive bilingual ICT study guides – Grade 10 – Units 6 and 7">
+<style>
+:root{--bg:#070b18;--tx:#eaf0ff;--mu:#9fb0d6;--b:#4f8cff;--o:#ff8a3d;--g:#2fe0b0;--v:#9d6bff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html[lang=en] ar,html[lang=ar] en{display:none}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.7 "Segoe UI",Tahoma,Arial,sans-serif;overflow-x:hidden;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+canvas{position:fixed;inset:0;z-index:0;opacity:.55}.w{position:relative;z-index:1;max-width:1040px;margin:auto;padding:0 18px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0}.logo{font-weight:800;letter-spacing:.14em;font-size:.95rem}.logo i{color:var(--o);font-style:normal}
+button.lg{background:#ffffff14;color:var(--tx);border:1px solid #ffffff2e;border-radius:22px;padding:6px 16px;font:inherit;cursor:pointer;backdrop-filter:blur(6px)}
+.hero{text-align:center;padding:48px 0 30px}.hero h1{font-size:clamp(2.1rem,6vw,3.7rem);line-height:1.15;margin:0;background:linear-gradient(100deg,var(--b),var(--v) 45%,var(--o));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mu);max-width:640px;margin:14px auto 0;font-size:1.1rem}
+.bits{display:inline-flex;gap:6px;margin-top:22px;direction:ltr}.bits b{width:34px;height:42px;border-radius:9px;display:grid;place-items:center;font:700 1.2rem ui-monospace,Consolas,monospace;background:#ffffff10;border:1px solid #ffffff26;cursor:pointer;transition:.2s}.bits b.on{background:var(--b);box-shadow:0 0 18px var(--b);transform:translateY(-4px)}
+.bv{display:block;margin-top:10px;color:var(--mu);font:600 .95rem ui-monospace,Consolas,monospace;direction:ltr}
+.gr{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:18px;margin:26px 0}
+.u{position:relative;border-radius:24px;padding:24px;background:linear-gradient(160deg,#ffffff12,#ffffff05);border:1px solid #ffffff22;overflow:hidden;transition:transform .25s,border-color .25s}.u:hover{transform:translateY(-6px);border-color:var(--c)}
+.u:before{content:"";position:absolute;inset:-40% -20% auto auto;width:260px;height:260px;border-radius:50%;background:var(--c);filter:blur(80px);opacity:.28}
+.u h2{margin:0 0 2px;font-size:1.5rem}.u .n{color:var(--c);font-weight:800;letter-spacing:.12em;font-size:.82rem}.u p{color:var(--mu);margin:6px 0 12px}
+.ch{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}.ch a{color:var(--tx);text-decoration:none;border:1px solid #ffffff30;border-radius:18px;padding:3px 12px;font-size:.88rem;background:#ffffff0c}.ch a:hover{background:var(--c);color:#06101f;border-color:var(--c)}
+.go{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.go a{flex:1;text-align:center;text-decoration:none;font-weight:700;padding:10px 14px;border-radius:14px;min-width:120px}.p1{background:var(--c);color:#06101f}.p2{border:1px solid var(--c);color:var(--c)}
+.ring{position:absolute;inset-block-start:20px;inset-inline-end:20px;width:64px;height:64px}.ring text{fill:var(--tx);font:700 14px "Segoe UI",Arial}
+.ft{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:20px 0}.ft div{padding:14px 16px;border-radius:16px;background:#ffffff0a;border:1px solid #ffffff1c}.ft b{display:block;font-size:1.05rem}.ft span{color:var(--mu);font-size:.92rem}
+h3.s{text-align:center;margin:36px 0 12px;font-size:1.4rem}.pa{display:flex;flex-wrap:wrap;gap:0;justify-content:center;counter-reset:s}.pa div{flex:1 1 200px;text-align:center;padding:12px 10px;position:relative}.pa div:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;margin:0 auto 6px;border-radius:50%;background:linear-gradient(135deg,var(--b),var(--v));font-weight:800}
+.pa small{display:block;color:var(--mu)}footer{text-align:center;color:var(--mu);padding:34px 0 26px;font-size:.9rem}
+@media(prefers-reduced-motion:reduce){canvas{display:none}*{transition:none!important}}
+</style></head><body><canvas id="cv"></canvas><div class="w">
+<div class="top"><div class="logo">ARCT<i>IQ</i> · ICT HUB</div><button class="lg" id="lt">العربية</button></div>
+<section class="hero"><h1><en>Learn it. Play with it.<br>Ace the exam.</en><ar>افهمها. جرّبها.<br>وتفوّق في الامتحان.</ar></h1>
+<p><en>Interactive bilingual guides for Grade 10 ICT: key points, live labs, flashcards, the most expected questions and unlimited practice.</en><ar>أدلة تفاعلية بالعربي والإنجليزي لمادة ICT للصف الأول الثانوي: أهم النقاط ومعامل حية وبطاقات وأهم الأسئلة المتوقعة وتدريب لا نهائي.</ar></p>
+<div class="bits" id="bt"></div><span class="bv" id="bv"></span></section>
+<div class="gr">
+<article class="u" style="--c:#4f8cff"><svg class="ring" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="#ffffff22" stroke-width="3"/><circle id="rg" cx="18" cy="18" r="15" fill="none" stroke="#4f8cff" stroke-width="3" stroke-dasharray="0 94" stroke-linecap="round" transform="rotate(-90 18 18)"/><text id="rt" x="18" y="22" text-anchor="middle">0%</text></svg>
+<div class="n">UNIT 6 · الوحدة 6</div><h2><en>Information Design</en><ar>تصميم المعلومات</ar></h2><p><en>Bits, hex, characters, binary math, complements, images and design.</en><ar>البتات والسادس عشر والأحرف والحساب الثنائي والمتمم والصور وتصميم المعلومات.</ar></p>
+<div class="ch"><a href="unit6.html#l2">6-2 Binary</a><a href="unit6.html#l3">6-3 Hex</a><a href="unit6.html#l4">6-4 Characters</a><a href="unit6.html#l5">6-5 Add/Sub</a><a href="unit6.html#l6">6-6 Complements</a><a href="unit6.html#l8">6-8 Images</a><a href="unit6.html#l10">6-10 Design</a></div>
+<div class="go"><a class="p1" href="unit6.html"><en>Open guide</en><ar>افتح الدليل</ar></a><a class="p2" href="unit6.html#pr"><en>Practice &amp; mock exam</en><ar>تدريب وامتحان</ar></a></div></article>
+<article class="u" style="--c:#2fe0b0"><div class="n">UNIT 7 · الوحدة 7</div><h2><en>Computers</en><ar>الكمبيوترات</ar></h2><p><en>Computer configuration, software and logic circuits.</en><ar>بنية الكمبيوتر والبرمجيات والدوائر المنطقية.</ar></p>
+<div class="ch"><a href="unit7.html#l1">7-1 Configuration</a><a href="unit7.html#l2">7-2 Software</a><a href="unit7.html#l3">7-3 Logic</a><a href="unit7.html#fl">Flashcards</a></div>
+<div class="go"><a class="p1" href="unit7.html"><en>Open guide</en><ar>افتح الدليل</ar></a><a class="p2" href="unit7.html#qz"><en>Practice quiz</en><ar>اختبار تدريبي</ar></a></div></article></div>
+<div class="ft"><div><b>🧪 <en>Live labs</en><ar>معامل حية</ar></b><span><en>Toggle bits, convert, add, paint pixels.</en><ar>بدّل البتات وحوّل واجمع وارسم بكسلات.</ar></span></div><div><b>🎯 <en>Expected questions</en><ar>أسئلة متوقعة</ar></b><span><en>At the end of every lesson.</en><ar>في نهاية كل درس.</ar></span></div><div><b>♾ <en>Unlimited practice</en><ar>تدريب لا نهائي</ar></b><span><en>Random questions, instant check.</en><ar>أسئلة عشوائية وتصحيح فوري.</ar></span></div><div><b>🌐 EN · عربي</b><span><en>Switch language anytime.</en><ar>بدّل اللغة في أي وقت.</ar></span></div></div>
+<h3 class="s"><en>Your study path</en><ar>مسار المذاكرة</ar></h3>
+<div class="pa"><div><b><en>Learn</en><ar>اقرأ</ar></b><small><en>Key points</en><ar>أهم النقاط</ar></small></div><div><b><en>Play</en><ar>جرّب</ar></b><small><en>Live lab</en><ar>المعمل</ar></small></div><div><b><en>Check</en><ar>اختبر</ar></b><small><en>Expected questions</en><ar>الأسئلة المتوقعة</ar></small></div><div><b><en>Prove it</en><ar>أثبت نفسك</ar></b><small><en>Mock exam</en><ar>امتحان تجريبي</ar></small></div></div>
+<footer>ARCTIQ · Egyptian Baccalaureate · 2025–2026</footer></div>
+<script>
+var L='en';document.getElementById('lt').onclick=function(){L=L=='en'?'ar':'en';document.documentElement.lang=L;document.documentElement.dir=L=='en'?'ltr':'rtl';this.textContent=L=='en'?'العربية':'English'};
+var bt=document.getElementById('bt'),bv=document.getElementById('bv'),v=[0,1,0,0,1,0,0,0];function dr(){bt.innerHTML='';v.forEach(function(x,i){var e=document.createElement('b');e.textContent=x;e.className=x?'on':'';e.onclick=function(){v[i]^=1;dr()};bt.appendChild(e)});var n=parseInt(v.join(''),2);bv.textContent=v.join('')+' = '+n+' = 0x'+n.toString(16).toUpperCase().padStart(2,'0')+(n>31&&n<127?'  = “'+String.fromCharCode(n)+'”':'')}dr();
+try{var s=JSON.parse(localStorage.getItem('u6')||'{}').st||{},r=0,t=0;for(var k in s){r+=s[k][0];t+=s[k][1]}var p=t?Math.round(r/t*100):0;document.getElementById('rt').textContent=p+'%';document.getElementById('rg').setAttribute('stroke-dasharray',(p*0.94)+' 94')}catch(e){}
+var c=document.getElementById('cv'),x=c.getContext('2d'),W,H,cl,dp;function rs(){W=c.width=innerWidth;H=c.height=innerHeight;cl=Math.ceil(W/22);dp=Array(cl).fill(0).map(function(){return Math.random()*H/22})}rs();addEventListener('resize',rs);
+(function f(){x.fillStyle='rgba(7,11,24,.16)';x.fillRect(0,0,W,H);x.font='16px monospace';for(var i=0;i<cl;i++){x.fillStyle=Math.random()<.06?'#ff8a3d':'#2b5bd6';x.fillText(Math.random()<.5?'0':'1',i*22,dp[i]*22);if(dp[i]*22>H&&Math.random()>.975)dp[i]=0;dp[i]+=.5}requestAnimationFrame(f)})();
+</script></body></html>
